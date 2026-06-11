@@ -1,0 +1,264 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    max-width: 1500px;
+}
+:root{
+    --primary-color: #1B262F;
+    --secondary-color: #BA4270;
+    --background-color: #FBFCFE;
+    --text-color: #36536B;
+    --text-color2: #6C8294;
+    --main-font: 'Times New Roman', Times, serif;
+    --second-font: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+body{
+    background-color: var(--background-color);
+}
+header{
+    padding: 30px 150px 0px 150px;
+}
+.desktop{
+    display: flex;
+}
+.phone{
+    display: none;
+}
+.mobile{
+    display: none;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+nav div{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 40px;
+}
+nav ul{
+    display: flex;
+    gap: 40px;
+}
+nav a{
+    color: var(--text-color);
+    font-family: var(--second-font);
+    font-size: 15px;
+    font-weight: 700;
+}
+nav button{
+    background: var(--secondary-color);
+    color: var(--background-color);
+    padding: 15px 25px;
+    border: none;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: 700;
+}
+.phone{
+    display: none;
+}
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    padding: 0px 150px 100px 150px;
+}
+.first{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+}
+.first  h1{
+    color: var(--text-color);
+    font-weight: 400;
+    font-size: 72px;
+    line-height: 72px;
+    width: 530px;
+    font-family: var(--main-font);
+}
+.second{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+}
+.second div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+    gap: 40px;
+    width: 400px;
+}
+.second h2{
+    font-weight: 400;
+    font-size: 48px;
+    color: var(--text-color);
+    font-family: var(--main-font);
+}
+.second p{
+    font-weight: 400;
+    font-size: 15px;
+    color: var(--text-color2);
+    font-family: var(--second-font);
+    line-height: 28px;
+    letter-spacing: 0px;
+}
+.third{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.third ul{
+    display: flex;
+    flex-direction: row;
+    gap: 250px
+}
+.third a{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.third a img{
+    width: 106px;
+}
+.third a p{
+    color: var(--text-color);
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 25px;
+    font-family: var(--second-font);
+}
+footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background: var(--primary-color);
+    width: 100%;
+    padding: 30px 150px;
+}
+footer div{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 50px;
+}
+footer ul{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+footer ul a{
+    font-weight: 700;
+    font-size: 15px;
+    font-family: var(--second-font);
+    color: var(--background-color);
+    letter-spacing: 0px;
+}
+input{
+    display: none;
+}
+
+@media screen and (max-width: 768px){
+    header{
+        padding: 30px;
+    }
+    nav{
+        justify-content: space-evenly;
+    }
+    main{
+        padding: 0px 100px 100px 100px;
+    }
+    .first{
+        flex-direction: column-reverse;
+        align-items: center;
+        text-align: center;
+    }
+    .first h1{
+        font-size: 48px;
+        line-height: 56px;
+    }
+    .second{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .second p{
+        width: 573px;
+    }
+    .second div{
+        align-items: center;
+    }
+    .third ul{
+        gap: 100px;
+    }
+    footer{
+        padding: 30px;
+    }
+}
+
+@media screen and (max-width: 568px){
+    .desktop{
+        display: none;
+    }
+    .phone{
+        display: flex;
+        background-image: url("./navicon.png");
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+    .mobile{
+        display: none;
+        flex-direction: column;
+        gap: 20px;
+        background: var(--primary-color);
+        padding: 50px;
+        width: 568px;
+        position: relative;
+        top: 0px;
+        left: 0px;
+    }
+    .phone:active .mobile{
+        display: flex;
+    }
+    header{
+        width: 100%;
+    }
+    nav{
+        justify-content: space-between;
+    }
+    .first h1{
+        font-size: 35px;
+        line-height: 36px;
+        width: 327px;
+    }
+    .second p{
+        width: 300px;
+    }
+    .third ul{
+        flex-direction: column;
+    }
+    footer{
+        flex-direction: column;
+        align-items: center;
+        gap: 50px;
+        padding: 50px
+    }
+    footer div{
+        flex-direction: column;
+    }
+    footer div ul{
+        flex-direction: column;
+    }
+}
